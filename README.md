@@ -6,13 +6,13 @@
 >
 > 心理学游戏与互动作品精选，献给学习者、教师、研究者和创作者。
 
-Psychology studies mind and behavior. Some phenomena are easier to grasp after five minutes of play than after ten pages of a textbook.
+Psychology studies mind and behavior. Some principles become clearer when you play with them than when you read about them.
 
-心理学研究心理与行为。有些现象，读十页教材不如亲手玩五分钟。
+心理学研究心理与行为。有些原理，玩一遍比读一遍更直观。
 
-Where a work has been empirically evaluated, the key study is cited.
+Selected entries include related peer-reviewed studies for further reading.
 
-凡有实证研究检验过的作品，均附上代表性文献。
+部分作品附有相关的已发表研究，供进一步阅读。
 
 ## Contents 目录
 
