@@ -1,8 +1,8 @@
 # Awesome Interactive Psychology [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of psychology games, explorable explanations, and open-source tools — for learners, teachers, researchers, and makers.
+> A curated list of psychology games and interactive experiences — for learners, teachers, researchers, and makers.
 >
-> 精选心理学游戏、可探索式解释（Explorable Explanations）与开源心理工具，献给学习者、教师、研究者和创作者。
+> 精选心理学游戏与互动体验，献给学习者、教师、研究者和创作者。
 
 Psychology is about how people change. The best way to understand it is often not to read about it, but to **play with it**.
 
@@ -10,23 +10,11 @@ Psychology is about how people change. The best way to understand it is often no
 
 ## Contents 目录
 
-- [Explorable Explanations 可探索式解释](#explorable-explanations-可探索式解释)
 - [Mental Health & Inner Experience 心理健康与内在体验](#mental-health--inner-experience-心理健康与内在体验)
 - [Social & Group Psychology 社会与群体心理](#social--group-psychology-社会与群体心理)
 - [Morality & Decision-Making 道德与决策](#morality--decision-making-道德与决策)
-- [Learning & Memory 学习与记忆](#learning--memory-学习与记忆)
 - [Perception & Cognition 知觉与认知](#perception--cognition-知觉与认知)
-- [Systems Thinking & Simulation 系统思维与模拟](#systems-thinking--simulation-系统思维与模拟)
-- [Statistics for Psychology 心理统计可视化](#statistics-for-psychology-心理统计可视化)
 - [Commercial Games 商业游戏](#commercial-games-商业游戏)
-- [Experiment Builders 实验编程工具](#experiment-builders-实验编程工具)
-- [Analysis Software 统计分析软件](#analysis-software-统计分析软件)
-- [Participate in Research 在线参与心理研究](#participate-in-research-在线参与心理研究)
-
-## Explorable Explanations 可探索式解释
-
-- [Explorable Explanations](https://explorabl.es/) - Hub of "learning through play" works and tools. / “边玩边学”互动作品与创作工具的总入口。
-- [Nicky Case](https://ncase.me/) - Creator of many of the works below; most are open source and public domain. / 下面许多作品的作者，大多开源并捐献到公共领域。
 
 ## Mental Health & Inner Experience 心理健康与内在体验
 
@@ -57,36 +45,11 @@ Psychology is about how people change. The best way to understand it is often no
 - [Absurd Trolley Problems](https://neal.fun/absurd-trolley-problems/) - A playful series of increasingly absurd trolley dilemmas. / 越来越离谱的电车难题合集，轻松好玩又能引发讨论。
 - [Clearer Thinking Tools](https://www.clearerthinking.org/tools) - Free interactive tools on decision-making, habits, and cognitive biases. / 关于决策、习惯和认知偏差的免费互动小工具。
 
-## Learning & Memory 学习与记忆
-
-- [How To Remember Anything Forever-ish](https://ncase.me/remember/) - Interactive comic on the forgetting curve and spaced repetition. / 互动漫画：遗忘曲线与间隔重复的原理和用法。
-- [The Learning Scientists](https://learningscientists.org/) - Cognitive psychologists sharing evidence-based study strategies, with free materials. / 认知心理学家分享循证学习策略，提供免费教学材料。
-
 ## Perception & Cognition 知觉与认知
 
 - [Optical Illusions & Visual Phenomena](https://michaelbach.de/ot/) - Over a hundred interactive illusions with scientific explanations, by Michael Bach. / 迈克尔·巴赫整理的上百个互动视错觉，并附科学解释。
 - [Human Benchmark](https://humanbenchmark.com/) - Test your reaction time, working memory, and other cognitive abilities. / 测试反应时、工作记忆等认知能力的小游戏。
-- [BrainFacts 3D Brain](https://www.brainfacts.org/3d-brain) - Rotate and explore brain regions in 3D. / 可旋转的 3D 大脑，逐个了解脑区功能。
 
-## Systems Thinking & Simulation 系统思维与模拟
-
-- [LOOPY](https://ncase.me/loopy/) - Draw circles and arrows to simulate feedback loops, e.g. a vicious cycle of rumination. ([source](https://github.com/ncase/loopy)) / 画圈画箭头即可模拟反馈回路，比如“内耗—失眠—更内耗”的恶性循环。
-- [Simulating the World (in Emoji)](https://ncase.me/sim/) - Build cellular-automaton worlds with emoji and simple rules. ([source](https://github.com/ncase/sim)) / 用 Emoji 和几条简单规则搭建元胞自动机世界。
-- [Fireflies](https://ncase.me/fireflies/) - How order emerges without a leader, through synchronizing fireflies. / 萤火虫同步闪烁：没有领导者，秩序如何自发涌现。
-- [TensorFlow Playground](https://playground.tensorflow.org/) - Tinker with a small neural network in the browser. / 在浏览器里摆弄一个小型神经网络，直观理解“联结主义”。
-
-## Statistics for Psychology 心理统计可视化
-
-- [Interpreting Cohen's d](https://rpsychologist.com/cohend/) - Visualize what an effect size actually means. / 可视化效应量 *d* 的实际含义。
-- [Understanding p-values](https://rpsychologist.com/pvalue/) - Simulate how p-values behave under different effect sizes and sample sizes. / 模拟不同效应与样本量下 *p* 值的分布。
-- [Understanding Statistical Power and Significance Testing](https://rpsychologist.com/d3/NHST/) - Interactive visualization of power, alpha, and beta. / 统计检验力、α 与 β 的互动图解。
-- [Interpreting Confidence Intervals](https://rpsychologist.com/d3/CI/) - What "95% confidence" really means. / “95% 置信区间”到底是什么意思。
-- [Interpreting Correlations](https://rpsychologist.com/correlation/) - See what correlations of different sizes look like. / 不同大小的相关系数长什么样。
-- [Understanding Bayesian Inference](https://rpsychologist.com/d3/bayes/) - Prior, likelihood, and posterior in one interactive plot. / 先验、似然与后验的互动图。
-- [Equivalence Testing](https://rpsychologist.com/d3/equivalence/) - How to test for "no meaningful effect". / 如何检验“没有实际意义的效应”。
-- [Seeing Theory](https://seeing-theory.brown.edu/) - Brown University's visual introduction to probability and statistics. / 布朗大学出品，概率与统计的可视化入门。
-- [Explained Visually](https://setosa.io/ev/) - Interactive explanations of math concepts such as conditional probability and PCA. / 条件概率、主成分分析等概念的互动解释。
-- [Guess the Correlation](http://guessthecorrelation.com/) - A game to train your intuition for correlation coefficients. / 猜相关系数的小游戏，训练统计直觉。
 
 ## Commercial Games 商业游戏
 
@@ -102,26 +65,6 @@ Paid games with thoughtful portrayals of psychological experience. / 付费游�
 - [Florence](https://store.steampowered.com/app/1102130/) - A short interactive story about first love and finding yourself. / 《佛罗伦斯》：关于初恋与找回自我的短篇互动故事。
 - [Kind Words](https://store.steampowered.com/app/1070710/) - Write and receive anonymous letters of encouragement. / 《温暖的话》：给陌生人写匿名鼓励信，也收到别人的善意。
 - [Disco Elysium](https://store.steampowered.com/app/632470/) - An RPG where your psychological traits speak as inner voices. / 《极乐迪斯科》：你的各种心理特质会变成脑海里的声音和你对话。
-
-## Experiment Builders 实验编程工具
-
-- [jsPsych](https://www.jspsych.org/) - JavaScript library for running behavioral experiments in a browser. ([GitHub](https://github.com/jspsych/jsPsych)) / 在浏览器中运行行为实验的 JavaScript 库。
-- [PsychoPy](https://www.psychopy.org/) - Open-source Python toolkit with a graphical builder for experiments. ([GitHub](https://github.com/psychopy/psychopy)) / 开源 Python 实验工具，带图形化搭建界面。
-- [lab.js](https://lab.js.org/) - Build online experiments visually or with code. ([GitHub](https://github.com/felixhenninger/lab.js)) / 可视化或写代码搭建在线实验。
-- [OpenSesame](https://osdoc.cogsci.nl/) - Graphical experiment builder for the social sciences. / 面向社会科学的图形化实验搭建工具。
-- [PsyToolkit](https://www.psytoolkit.org/) - Free toolkit for online surveys and cognitive experiments, with a library of ready-made tasks. / 免费的在线问卷与认知实验工具，内置大量现成范式。
-
-## Analysis Software 统计分析软件
-
-- [JASP](https://jasp-stats.org/) - Free, open-source alternative to SPSS with Bayesian analyses built in. ([GitHub](https://github.com/jasp-stats/jasp-desktop)) / 免费开源的 SPSS 替代品，内置贝叶斯分析。
-- [jamovi](https://www.jamovi.org/) - Free spreadsheet-style statistics software built on R. ([GitHub](https://github.com/jamovi/jamovi)) / 基于 R 的免费表格式统计软件。
-- [lavaan](https://lavaan.ugent.be/) - R package for structural equation modeling, including mediation and CFA. ([GitHub](https://github.com/yrosseel/lavaan)) / 结构方程模型 R 包，可做中介分析和验证性因子分析。
-
-## Participate in Research 在线参与心理研究
-
-- [Project Implicit](https://implicit.harvard.edu/) - Take Implicit Association Tests (IAT) and learn about implicit bias. / 参与内隐联想测验（IAT），了解内隐偏见。
-- [TestMyBrain](https://www.testmybrain.org/) - Take cognitive tests that contribute to research and get personal feedback. / 完成认知测验为科研贡献数据，并获得个人反馈。
-- [Open-Source Psychometrics Project](https://openpsychometrics.org/) - Open-source versions of personality and attitude tests, with open data. For education only. / 人格与态度测验的开源版本，并公开数据。仅供学习参考，不能用于诊断。
 
 ## Disclaimer 声明
 
