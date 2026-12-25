@@ -1,8 +1,10 @@
-# Awesome Interactive Psychology [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Play to Understand: A Curated List of Psychology Games [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+**玩中理解：心理学游戏精选**
 
 > A curated list of psychology games and interactive experiences — for learners, teachers, researchers, and makers.
 >
-> 精选心理学游戏与互动体验，献给学习者、教师、研究者和创作者。
+> 心理学游戏与互动作品精选，献给学习者、教师、研究者和创作者。
 
 Psychology studies mind and behavior. Some phenomena are easier to grasp after five minutes of play than after ten pages of a textbook.
 
