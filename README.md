@@ -55,6 +55,7 @@ Selected entries include related peer-reviewed studies for further reading.
 
 - [Optical Illusions & Visual Phenomena](https://michaelbach.de/ot/) - A collection of interactive visual illusions with scientific explanations, by Michael Bach. / 迈克尔·巴赫整理的互动视错觉合集，附科学解释。
 - [Human Benchmark](https://humanbenchmark.com/) - Short tasks on reaction time, working memory, and more. Not standardized measures; good for classroom demos, not for individual assessment. / 反应时、工作记忆等小测验。非标准化测量，适合课堂演示，不适合做个体评估。
+- [Stroop Test](https://z-ax.com/mindspeed/stroop-test/) - Browser version of the classic Stroop task: name the ink colour, not the word, and see how much the conflicting word slows you down. Free, no sign-up; a quick classroom demo of interference, not a clinical measure. / 经典斯特鲁普任务的网页版：说出字的颜色而不是字义，体会冲突信息带来的减速。免费、无需注册，适合课堂演示干扰效应，并非临床测量。
 
 
 ## Commercial Games 商业游戏
